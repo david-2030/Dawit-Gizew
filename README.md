@@ -1,19 +1,30 @@
-# 👋 Hi, I'm Dawit Gizew Alemu
+ # Hi, I'm Dawit Gizew Alemu 👋
 
-A highly motivated **Computer Science Graduate** and **IT Professional** with hands-on experience in managing IT infrastructure, databases, and enterprise systems. I specialize in backend tools, data management automation, and tracking technologies.
+**Computer Science Graduate | IT Professional | Data Analyst & Automation Specialist**  
+📍 Addis Ababa, Ethiopia
+
+A highly motivated IT professional with hands-on experience in managing IT infrastructure, databases, enterprise systems, and fleet operations. I specialize in turning operational data into **automated workflows, live dashboards, and actionable insights**.
+
+---
 
 ### 🛠️ Core Tech Stack & Skills
-- **Languages:** Python, SQL, JavaScript, HTML/CSS
+- **Languages & Web:** Python, SQL, JavaScript, HTML/CSS
+- **Data & BI:** Excel (Tables, Pivot Tables/Charts), Google Sheets, Looker Studio
 - **Databases & Servers:** MariaDB, MySQL, Linux Server Administration
-- **Systems & Tools:** ERPNext, Git/GitHub, Advanced Excel
-- **Specialties:** Systems Administration, Fleet Management Systems, Network Troubleshooting
+- **Systems & Automation:** ERPNext, AppSheet, Make.com, Gemini API, Telegram Bots, Git/GitHub
+- **Specialties:** Systems Administration, Fleet & GPS Tracking Systems, Compliance Automation, Network Troubleshooting
+
+---
 
 ### 🚀 What I'm Currently Working On
-- Developing custom automated reporting applications using **Python**.
+- Building automated fleet operations, fuel, and compliance tracking dashboards (Looker Studio, Excel, AppSheet).
+- Developing custom automated reporting and multi-platform AI content pipelines (Python, Make.com, Gemini API).
 - Managing and optimizing enterprise database architectures.
-- Enhancing my skills in **Data Analysis** and advanced IT systems management.
+- Advancing my Data Analytics skills through the ALX Data Analyst program.
 
-### 📫 Connect with Me:
-- **LinkedIn:** [linkedin.com/in/dawit-gizew-b97b72347](https://www.linkedin.com/in/dawit-gizew-b97b72347/)
+---
+
+### 📫 Connect with Me
+- **LinkedIn:** [Dawit Gizew](https://www.linkedin.com/in/dawit-gizew-b97b72347)
 - **Telegram:** [@DawitGizew](https://t.me/DawitGizew)
-- **Email:** dawitgizaw137@gmail.com# Dawit-Gizew
+- **Email:** [dawitgizaw137@gmail.com](mailto:dawitgizaw137@gmail.com)
