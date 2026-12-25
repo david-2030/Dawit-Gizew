@@ -27,4 +27,4 @@ A highly motivated IT professional with hands-on experience in managing IT infra
 ### 📫 Connect with Me
 - **LinkedIn:** [Dawit Gizew](https://www.linkedin.com/in/dawit-gizew-b97b72347)
 - **Telegram:** [@DawitGizew](https://t.me/DawitGizew)
-- **Email:** [dawitgizaw137@gmail.com](mailto:dawitgizaw137@gmail.com)
+- **Email:** [dawitgizaw137@gmail.com](mailto:davidgizew@gmail.com)
